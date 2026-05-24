@@ -95,6 +95,8 @@ body {
 
 .contact-info__block--center {
   justify-content: center;
+
+  
 }
 
 .contact-info__item {
@@ -266,4 +268,9 @@ body {
 
 .additional-info__languages-item {
   color: var(--secondary-text-color);
+}
+
+.hopefully :hover{
+
+opacity: 100%;
 }
