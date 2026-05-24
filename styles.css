@@ -30,6 +30,7 @@ body {
   justify-content: space-between;
 }
 
+
 .fv {
   display: flex;
   flex-direction: column;
@@ -90,11 +91,13 @@ body {
 .contact-info__block {
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+ justify-content: space-between;
 }
 
 .contact-info__block--center {
   justify-content: center;
+
+  
 }
 
 .contact-info__item {
@@ -242,28 +245,149 @@ body {
   text-align: left;
   margin-bottom: 10px;
   font-size: 15px;
+  margin : 10px
 }
 
 .additional-info__education-university-speciality {
   color: var(--primary-text-color);
   text-align: left;
   margin-bottom: 10px;
+  margin: 10px;
 }
 
 .additional-info__education-university-name {
   color: var(--secondary-text-color);
+  margin:  10px;
 }
 
 .additional-info__languages {
   margin-bottom: 20px;
+  
 }
 
 .additional-info__languages-header {
   color: var(--secondary-text-color);
   text-align: left;
   margin-bottom: 20px;
+  
 }
 
 .additional-info__languages-item {
   color: var(--secondary-text-color);
+  margin:  10px;
+}
+
+.hopefully :hover{
+
+opacity: 100%;
+}
+
+
+
+.additional-info__Hobbies {
+  margin-bottom: 20px;
+  
+}
+
+.additional-Hobbies {
+  color: var(--secondary-text-color);
+  text-align: left;
+  margin-bottom: 20px;
+  
+}
+
+.Hobbies{
+  color: var(--secondary-text-color);
+  padding-left: 20px;
+  
+}
+ .Hobbies li{
+  margin-bottom: 10px;
+ }
+
+  .Hobbies li h3 {
+    color: black;
+  }
+
+ /*new*/
+/*add feature*/
+.preview-link {
+  position: relative;
+  color: #000000;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration:underline
+}
+
+.preview-link .preview-box {
+  display: none;
+  position: absolute;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: auto;
+  border: 2px solid #ff9a00;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px hsla(0, 0%, 0%, 0.082);
+  z-index: 10;
+}
+
+.preview-link:hover .preview-box {
+  display: block;
+}
+
+
+
+.kerangajaib {
+  position: relative; 
+  width: 100%;
+  height: 100px;      
+  margin-top: 30px;   
+  clear: both;        
+}
+
+
+.tombol-cl {
+  position: absolute; 
+  bottom: 10px;       
+  width: 140px;
+  height: 45px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  font-size: 13px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  display: none;    
+}
+
+
+.posisi-kiri {
+  left: 20px;        
+  background-color: #00aeef;
+}
+
+.posisi-kanan {
+  right: 20px;       
+  background-color: #ed1848;
+}
+
+
+#btnA { display: block; } /* Tombol A wajib muncul di awal */
+#btnC { background-color: #ffc813; }
+#btnD { background-color: #ed1848; }
+
+.media-cl {
+  position: fixed; 
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: none;
+  z-index: 10000;
+}
+.media-cl img {
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
 }
