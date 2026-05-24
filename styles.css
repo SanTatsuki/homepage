@@ -316,7 +316,7 @@ opacity: 100%;
   color: #000000;
   cursor: pointer;
   font-weight: bold;
-  text-decoration:none
+  text-decoration:underline
 }
 
 .preview-link .preview-box {
