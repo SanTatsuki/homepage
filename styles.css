@@ -1,3 +1,6 @@
+/* stylelint-disable selector-id-pattern */
+/* stylelint-disable selector-class-pattern */
+
 /* General styles */
 
 * {
@@ -51,7 +54,7 @@ body {
   margin-bottom: 15px;
 }
 
-@media screen and (max-width: 576px) {
+@media screen and (width <= 576px) {
   .main-info,
   .contact_info_container {
     flex-direction: column;
@@ -243,16 +246,18 @@ body {
 .additional-info__education-university-durability {
   color: var(--durability-text-color);
   text-align: left;
-  margin-bottom: 10px;
+  margin : 10px ;
+  margin-bottom: 20px;
   font-size: 15px;
-  margin : 10px
+  
 }
 
 .additional-info__education-university-speciality {
   color: var(--primary-text-color);
   text-align: left;
-  margin-bottom: 10px;
   margin: 10px;
+  margin-bottom: 20px;
+  
 }
 
 .additional-info__education-university-name {
@@ -278,8 +283,7 @@ body {
 }
 
 .hopefully :hover{
-
-opacity: 100%;
+opacity: 1;
 }
 
 
@@ -301,6 +305,7 @@ opacity: 100%;
   padding-left: 20px;
   
 }
+
  .Hobbies li{
   margin-bottom: 10px;
  }
@@ -309,11 +314,12 @@ opacity: 100%;
     color: black;
   }
 
- /*new*/
-/*add feature*/
+ /* new */
+
+/* add feature */
 .preview-link {
   position: relative;
-  color: #000000;
+  color: #000;
   cursor: pointer;
   font-weight: bold;
   text-decoration:underline
@@ -329,7 +335,7 @@ opacity: 100%;
   height: auto;
   border: 2px solid #ff9a00;
   border-radius: 8px;
-  box-shadow: 0px 4px 10px hsla(0, 0%, 0%, 0.082);
+  box-shadow: 0 4px 10px hsl(0deg 0% 0% / 8.2%);
   z-index: 10;
 }
 
@@ -359,7 +365,7 @@ opacity: 100%;
   color: white;
   font-weight: bold;
   font-size: 13px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  box-shadow: 0 4px 8px rgb(0 0 0 / 15%);
   display: none;    
 }
 
@@ -387,7 +393,8 @@ opacity: 100%;
   display: none;
   z-index: 10000;
 }
+
 .media-cl img {
   border-radius: 8px;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  box-shadow: 0 10px 25px rgb(0 0 0 / 30%);
 }
